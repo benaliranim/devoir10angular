@@ -11,7 +11,7 @@ import { Auth } from '../services/auth';
   selector: 'app-recherche-par-materiau',
   imports: [CommonModule, FormsModule, RouterLink],
   templateUrl: './recherche-par-materiau.html',
-  styleUrls: ['./recherche.css']
+  styleUrls: ['./recherchemat.css']
 })
 export class RechercheParMateriauComponent implements OnInit {
 

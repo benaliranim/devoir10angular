@@ -33,16 +33,9 @@ export class meubleService {
         email: "chaise@furniture.com",
         materiau: { idmateriau: 1, nommateriau: "Bois" }
       },
+  
       {
         idmeuble: 2,
-        nommeuble: "Table en Marbre Blanc",
-        prix: 890,
-        description: "Table élégante en marbre blanc avec pied en métal doré.",
-        email: "tablemarbre@furniture.com",
-        materiau: { idmateriau: 4, nommateriau: "Pierre / Marbre" }
-      },
-      {
-        idmeuble: 3,
         nommeuble: "Canapé en Cuir Noir",
         prix: 2100,
         description: "Canapé 3 places en cuir véritable, design moderne.",
@@ -50,7 +43,7 @@ export class meubleService {
         materiau: { idmateriau: 3, nommateriau: "Tissu / Cuir" }
       },
       {
-        idmeuble: 4,
+        idmeuble: 3,
         nommeuble: "Bureau en Métal Industriel",
         prix: 590,
         description: "Bureau de style industriel avec structure en métal et plateau en bois brut.",
@@ -58,37 +51,13 @@ export class meubleService {
         materiau: { idmateriau: 2, nommateriau: "Métal" }
       },
       {
-        idmeuble: 5,
+        idmeuble: 4,
         nommeuble: "Table Basse en Verre",
         prix: 450,
         description: "Table basse élégante en verre trempé et acier chromé.",
         email: "tablebasse@furniture.com",
         materiau: { idmateriau: 5, nommateriau: "Verre" }
       },
-      {
-        idmeuble: 6,
-        nommeuble: "Armoire en Bois Massif",
-        prix: 1300,
-        description: "Grande armoire 3 portes en chêne massif, finition naturelle.",
-        email: "armoire@furniture.com",
-        materiau: { idmateriau: 1, nommateriau: "Bois" }
-      },
-      {
-        idmeuble: 7,
-        nommeuble: "Chaise de Bureau Ergonomique",
-        prix: 320,
-        description: "Chaise de bureau en tissu respirant avec base en métal noir.",
-        email: "chaisebureau@furniture.com",
-        materiau: { idmateriau: 2, nommateriau: "Métal" }
-      },
-      {
-        idmeuble: 8,
-        nommeuble: "Commode Vintage en Bois",
-        prix: 760,
-        description: "Commode à 4 tiroirs en bois recyclé style vintage.",
-        email: "commode@furniture.com",
-        materiau: { idmateriau: 1, nommateriau: "Bois" }
-      }
     ];
   }
 
@@ -148,4 +117,9 @@ export class meubleService {
     });
     return this.meublesRecherche;
   }
+    ajoutemateriau(mat:materiau): void {
+    mat.idmateriau = this.materiaus.length + 1;
+    this.materiaus.push(mat);
+  }
+  
 }

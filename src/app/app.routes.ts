@@ -8,6 +8,7 @@ import { RechercheParNom } from './recherche-par-nom/recherche-par-nom';
 import { Login } from './login/login';
 import { Forbidden } from './forbidden/forbidden';
 import { meublesguard } from './services/meuble-guard';
+import { ListeMateriauComponent } from './liste-materiau/liste-materiau';
 
 export const routes: Routes = [
     {path:"meubles",component:meublesComponent},
@@ -17,5 +18,6 @@ export const routes: Routes = [
     { path: 'rechercheParNom', component: RechercheParNom },
     {path:'login',component:Login},
     {path:'app-forbidden',component:Forbidden},
-    {path:"",redirectTo:"meubles",pathMatch:"full"}
+    {path:"",redirectTo:"meubles",pathMatch:"full"},
+    {path:'listemateriaux',component:ListeMateriauComponent},
 ];

@@ -1,0 +1,36 @@
+<div class="container">
+  <div class="card shadow mb-4">
+    <div class="card-body">
+      <div class="col-sm-4 col-md-4 col-lg-4 mb-4">
+        <app-update-materiau
+          [materiau]="updatedMat"
+          (materiauUpdated)="materiauUpdated($event)"
+          [ajout]="ajout"
+        >
+        </app-update-materiau>
+      </div>
+
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>ID Matériau</th>
+            <th>Nom Matériau</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (mat of materiaux; track mat.idmateriau) {
+          <tr>
+            <td>{{ mat.idmateriau }}</td>
+            <td>{{ mat.nommateriau }}</td>
+            <td>
+              <a class="btn btn-success" (click)="updateMat(mat)">Éditer</a>
+            </td>
+          </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

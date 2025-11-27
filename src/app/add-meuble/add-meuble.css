@@ -1,0 +1,96 @@
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #a90e5e;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.col-sm-2, .col-sm-4, .col-sm-6 {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+input.form-control, select.form-control {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input.form-control:focus, select.form-control:focus {
+  border-color: #a90e5e;
+  box-shadow: 0 0 5px rgba(169, 14, 94, 0.3);
+  outline: none;
+}
+
+.text-danger {
+  font-size: 0.85rem;
+  color: #dc3545;
+  margin-top: 3px;
+}
+
+button.btn-success {
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  background-color: #28a745;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button.btn-success:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+}
+
+.mt-3 {
+  margin-top: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .col-sm-2, .col-sm-4, .col-sm-6 {
+    flex: 1 1 100%;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  input.form-control, select.form-control {
+    font-size: 0.95rem;
+  }
+
+  button.btn-success {
+    width: 100%;
+  }
+}

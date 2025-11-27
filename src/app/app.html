@@ -42,6 +42,9 @@
             <li>
               <a class="dropdown-item" routerLink="/RechercheParMateriau">Recherche Par Materiau</a>
             </li>
+             @if(authService.isAdmin()) {
+            <li> <a class="dropdown-item" routerLink="/listemateriaux">Gestion des materiaux</a>
+            </li>}
           </ul>
         </li>
       </ul>

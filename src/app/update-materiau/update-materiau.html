@@ -1,0 +1,31 @@
+<form>
+  <div [hidden]="ajout">
+    <label>ID materiau</label>
+    <input
+      type="text"
+      [(ngModel)]="materiau.idmateriau"
+      name="idmateriau"
+      class="form-control w-25"
+    />
+  </div>
+  <div>
+    <label>Nom materiau</label>
+    <input
+      type="text"
+      [(ngModel)]="materiau.nommateriau"
+      name="nommateriau"
+      class="form-control"
+      placeholder="Entrez un nom de materiau..."
+    />
+  </div>
+  <div class="mt-2">
+    <button
+      type="submit"
+      [disabled]="!materiau.nommateriau"
+      class="btn btn-success"
+      (click)="savemateriau()"
+    >
+      {{ ajout ? 'Ajouter' : 'Modifier' }}
+    </button>
+  </div>
+</form>

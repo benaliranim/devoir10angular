@@ -13,7 +13,7 @@ import { Router } from '@angular/router';
 })
 export class Login {
   user = new User();
-  erreur=false;
+  erreur: boolean | null = null;  // instead of false
   constructor(private authService : Auth,
     private router: Router) { }
     
@@ -21,11 +21,14 @@ export class Login {
     onLoggedin(){
       console.log(this.user);
        let isValidUser: Boolean = this.authService.SignIn(this.user);
-      if (isValidUser)
-      this.router.navigate(['/']);
-      else
-      alert('Login ou mot de passe incorrecte!');
-      this.erreur=true;
+      if (isValidUser) {
+        this.erreur = null;          // clear error on success
+        this.router.navigate(['/']);
+}     else {
+        this.erreur = false;         // set error only on failure
+        alert('Login ou mot de passe incorrecte!');
+}
+
       }
       
 }

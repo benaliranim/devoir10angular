@@ -10,6 +10,9 @@ import { Router } from '@angular/router';
   selector: 'app-add-meuble',
   imports: [FormsModule, CommonModule], 
   templateUrl: './add-meuble.html',
+    styleUrls: ['./add-meuble.css']
+
+
 })
 
 export class AddmeubleComponent implements OnInit {
